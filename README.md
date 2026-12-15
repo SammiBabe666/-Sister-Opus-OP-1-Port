@@ -133,3 +133,7 @@ with every service Sister uses: the effect-page queries (2.2) and `fast_moves` (
 ## Licence
 GPL-3.0-or-later with the OP-1 firmware additional permission (see `NOTICE`, `LICENSE`). SISTER © 2026 Hundekraft;
 Opus plugin kit © LizardMan (GPL-3.0); port © 2026 SammiBabe666. Not affiliated with Teenage Engineering.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
